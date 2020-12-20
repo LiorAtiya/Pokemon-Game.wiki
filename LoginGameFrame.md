@@ -1,7 +1,6 @@
-LoginFrameGame class represents a GUI class to present a game on a graph.<br>
-which contains features of the game window and the creation of
-a panel for drawing components on the frame window.
+LoginGameFrame class is used for the login window of the game (GUI)<br>
+Containing within it the inputs of ID and a stage in the game and beyond the beginning of the game
 
 Methods:<br>
-initFrame() - Defines the size of the window and the icon of the window.<br>
-initGamePanel(Arena ar) - Defines a new panel for creating all the components on the frame.
+initBackgroundImage() - defines a background image<br>
+initLoginGame() - defines the features within the frame: Create text and a button and position them in a window<br>
