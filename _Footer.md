@@ -25,4 +25,10 @@ This is how the shortest route to each Pokemon in the game to which the agent is
 The agent goes through a list of nodes until he reaches Pokemon. When the agent has eaten the Pokemon he gets a new route to a new Pokemon
 when a situation arises where an agent in a game is stuck at the edge we will make a low break and a high number of moves so that he can eat the Pokmon and advance to the next edge.
 
+## How to start playing:
+When you run the game you will see the current entry game
 
+In it you will be required to fill in 2 fields:
+1) ID in which the personal ID must be entered.
+2) Choose level- here you need to enter the stage number where you want to play (between 0-23)
+<img src="http://up419.siz.co.il/up1/yzyodtzteim5.jpeg" width="900" height="400">
