@@ -3,18 +3,18 @@
 **[How to use in a project](www.google.com)**
 
 **Part One - Directed Weighted Graph**
-* NodeData
-* DWGraph Algo
-* DWGraph DS
+* [NodeData]
+* [DWGraph DS](https://github.com/LiorAtiya/Pokemon_Game/wiki/DWGraph_DS)
+* [DWGraph Algo](https://github.com/LiorAtiya/Pokemon_Game/wiki/Home-DWGraph_Algo)
 
 **Part Two - Pokemon game (GameClient)**
-* Ex2
-* MainGame
-* Agent
-* Arena
-* Pokemon
+* [Ex2]
+* [MainGame](https://github.com/LiorAtiya/Pokemon_Game/wiki/MainGame)
+* [Agent](https://github.com/LiorAtiya/Pokemon_Game/wiki/Agent)
+* [Arena](https://github.com/LiorAtiya/Pokemon_Game/wiki/Agent)
+* [Pokemon](https://github.com/LiorAtiya/Pokemon_Game/wiki/Pokemon)
 
-*GUI*
-* LoginGameFrame
-* GameFrame
-* GamePanel
+**GUI**
+* [LoginGameFrame]()
+* [GameFrame]()
+* [GamePanel](https://github.com/LiorAtiya/Pokemon_Game/wiki/GamePanel)
