@@ -6,7 +6,7 @@
 **Part One - Directed Weighted Graph**
 * [NodeData](https://github.com/LiorAtiya/Pokemon_Game/wiki/NodeData)
 * [DWGraph DS](https://github.com/LiorAtiya/Pokemon_Game/wiki/DWGraph_DS)
-* [DWGraph Algo](https://github.com/LiorAtiya/Pokemon_Game/wiki/Home-DWGraph_Algo)
+* [DWGraph Algo](https://github.com/LiorAtiya/Pokemon_Game/wiki/DWGraph_Algo)
 
 **Part Two - Pokemon game (GameClient)**
 * [Ex2](https://github.com/LiorAtiya/Pokemon_Game/wiki/Ex2)
