@@ -1,7 +1,7 @@
 # Menu
 **[Home](https://github.com/LiorAtiya/Pokemon_Game/wiki)**<br>
 **[Project architecture](www.google.com)**<br>
-**[How to use in a project](www.google.com)**
+**[How to use the project](www.google.com)**
 
 **Part One - Directed Weighted Graph**
 * [NodeData]
