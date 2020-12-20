@@ -67,4 +67,4 @@ When the time limit expires the game stops running
 |  10   |  511  |  530  |  22   |  248  |  270  |
 |  11   | 1523  |  587  |  23   |  507  |  593  |
 
-# are you ready?
+# are you ready? <img src="https://secure.img1-fg.wfcdn.com/im/02238154/compr-r85/8470/84707680/pokemon-pikachu-wall-decal.jpg" width="70" height="100">
