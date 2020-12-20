@@ -4,7 +4,7 @@
 **[How to use the project](https://github.com/LiorAtiya/Pokemon_Game/wiki/How-to-use-the-project)**
 
 **Part One - Directed Weighted Graph**
-* [NodeData]
+* [NodeData](https://github.com/LiorAtiya/Pokemon_Game/wiki/NodeData)
 * [DWGraph DS](https://github.com/LiorAtiya/Pokemon_Game/wiki/DWGraph_DS)
 * [DWGraph Algo](https://github.com/LiorAtiya/Pokemon_Game/wiki/Home-DWGraph_Algo)
 
