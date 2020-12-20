@@ -39,5 +39,5 @@ Time to finish the game.<br>
 stage.<br>
 General score.<br>
 moves.<br>
-And a score for each agent.<br><br>
+And a score for each agent.<br>
 <img src="http://up419.siz.co.il/up3/jxzwzugotjod.jpeg" width="500" height="300">
