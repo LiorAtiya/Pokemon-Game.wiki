@@ -36,11 +36,13 @@ In it you will be required to fill in 2 fields:**
 </p>
 **You will then be taken to the game window<br>
 It will display the game board with the Pokemon and Agents graph according to the stage.**<br> <br>
+
 Time to finish the game.<br>
 stage.<br>
 General score.<br>
 moves.<br>
 And a score for each agent.<br>
+
 <p align="center">
 <img src="http://up419.siz.co.il/up3/jxzwzugotjod.jpeg" width="500" height="300">
 </p>
