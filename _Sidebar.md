@@ -16,6 +16,6 @@
 * [Pokemon](https://github.com/LiorAtiya/Pokemon_Game/wiki/Pokemon)
 
 **GUI**
-* [LoginGameFrame]()
-* [GameFrame]()
+* [LoginGameFrame](https://github.com/LiorAtiya/Pokemon_Game/wiki/LoginGameFrame)
+* [GameFrame](https://github.com/LiorAtiya/Pokemon_Game/wiki/GameFrame)
 * [GamePanel](https://github.com/LiorAtiya/Pokemon_Game/wiki/GamePanel)
