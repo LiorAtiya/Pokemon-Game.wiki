@@ -76,3 +76,12 @@ By the comparator in this class) and thus arrange the node with the shortest rou
 The algorithm then passes over neighbors using an iterator of each vertex starting from src and removing
 From the queue with the shortest route and marked  for it the distance and the parent node.
 Which ensures that we will not be able to reach every junction with a shorter route.
+
+**BFS(node_data n)**
+Bfs algorithm
+Algorithm that checks whether an unweighted graph is linked.
+The algorithm goes through the collection of all the nodes in the graph and sets them a value of 0.
+And to the source node defines a tag1.
+It then sets a queue to insert the source node and when it enters the loop it takes out the source node.
+He then goes through the neighbors' collection of the node that was removed from the queue and sets it a tag 1 value and adds it to the queue in a loop.
+Eventually we will be able to check if there is a node that has not been tagged and as a result we will know that the graph is not a link.
