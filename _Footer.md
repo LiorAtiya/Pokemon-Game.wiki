@@ -29,7 +29,7 @@ when a situation arises where an agent in a game is stuck at the edge we will ma
 **When you run the game you will see the current entry game
 In it you will be required to fill in 2 fields:**
 
-1) ID in which the personal ID must be entered.
+1) ID- in which the personal ID must be entered.
 2) Choose level- here you need to enter the stage number where you want to play (between 0-23)
 <p align="center">
 <img src="http://up419.siz.co.il/up1/yzyodtzteim5.jpeg" width="250" height="400">
