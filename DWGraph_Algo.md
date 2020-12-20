@@ -46,3 +46,23 @@ The algorithm then passes over neighbors by using iterator of each vertex starti
 from the queue the neighbor with the shortest route.
 Which ensures that we will not be able to reach every junction with a shorter route.
 Will finally return the tag value of the destination node.
+
+shortestPath(int src, int dest)
+returns the the shortest path between src to dest - as an ordered List of nodes:
+src--> n1-->n2-->...dest.
+By pass the shortest path from the end to the beginning.
+If no such path exists return null.
+The method sends the given values of src and dest to the shortestPathDist method (),
+and adds to the ArrayList the nodes of the corresponding path by value of info
+add to the list the dest and then the parent vertex (defined in the info of each node) until you reach the src.
+and the method will return this list.
+
+save(String file)
+Saves this weighted (directed) graph to the given
+file name - in JSON format
+
+load(String file)
+This method load a graph to this graph algorithm.
+if the file was successfully loaded - the underlying graph
+of this class will be changed (to the loaded one), in case the
+graph was not loaded the original graph should remain "as is".
