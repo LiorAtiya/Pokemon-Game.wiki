@@ -10,7 +10,7 @@ edgeSize- Contains the number of edges in the graph.
  This implement edge_data that represents the set of operations applicable on a
  directional edge(src,dest) in a (directional) weighted graph.
 
-''DWGraph_DS()''
+*DWGraph_DS()*
 A constructor that sets default values for a graph.
 
 addNode(node_data n)
