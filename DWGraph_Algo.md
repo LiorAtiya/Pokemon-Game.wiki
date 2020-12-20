@@ -66,3 +66,13 @@ This method load a graph to this graph algorithm.
 if the file was successfully loaded - the underlying graph
 of this class will be changed (to the loaded one), in case the
 graph was not loaded the original graph should remain "as is".
+
+**Dijkstra(directed_weighted_graph g, node_data src)**
+Application of dijkstra algorithm.
+The algorithm gets the start and value and first goes through all the nodes in the graph using an iterator
+And updates the tag value to Double.Max_Value and sets the information to null.
+Then insert the source node into the PriorityQueue structure that allows you to say priority (this priority has been set
+By the comparator in this class) and thus arrange the node with the shortest route at the top of the queue.
+The algorithm then passes over neighbors using an iterator of each vertex starting from src and removing
+From the queue with the shortest route and marked  for it the distance and the parent node.
+Which ensures that we will not be able to reach every junction with a shorter route.
