@@ -49,3 +49,20 @@ And a score for each agent.<br>
 </p>
 
 When the time limit expires the game stops running
+
+***In the table you can see scores according to the game strategy we built***
+
+| Level | Grade | moves | Level | Grade | moves |  
+| :---: | :---: | :---: | :---: | :---: | :---: |
+|   0   |  147  |  241  |  12   |   79  |  241  |
+|   1   |  578  |  517  |  13   |  275  |  511  |
+|   2   |  269  |  248  |  14   |  119  |  241  |
+|   3   |  844  |  547  |  15   |  403  |  575  |
+|   4   |  250  |  254  |  16   |  240  |  264  |
+|   5   |  598  |  574  |  17   | 1181  |  590  |
+|   6   |   86  |  243  |  18   |   40  |  239  |
+|   7   |  396  |  568  |  19   |  259  |  526  |
+|   8   |   73  |  241  |  20   |  169  |  242  |
+|   9   |  511  |  530  |  21   |  179  |  580  |
+|  10   |  511  |  530  |  22   |  248  |  270  |
+|  11   | 1523  |  587  |  23   |  507  |  593  |
