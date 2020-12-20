@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<img src="https://licensinginternational.org/wp-content/uploads/2019/11/Pokemon.jpg" width="900" height="400">
+<img src="https://licensinginternational.org/wp-content/uploads/2019/11/Pokemon.jpg" width="800" height="300">
 </p>    
 
                                             
