@@ -1,4 +1,4 @@
-LoginFrameGame class represents a GUI class to present a game on a graph.
+FrameGame class represents a GUI class to present a game on a graph.
 which contains features of the game window and the creation of a panel for drawing components on the frame window.
 
 Methods:
