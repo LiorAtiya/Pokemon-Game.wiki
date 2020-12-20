@@ -34,7 +34,7 @@ In it you will be required to fill in 2 fields:**
 <p align="center">
 <img src="http://up419.siz.co.il/up1/yzyodtzteim5.jpeg" width="250" height="400">
 </p>
-**You will then be taken to the game window<br>
+**You will then be taken to the game window
 It will display the game board with the Pokemon and Agents graph according to the stage.**<br> <br>
 
 Time to finish the game.<br>
