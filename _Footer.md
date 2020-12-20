@@ -41,4 +41,6 @@ stage.<br>
 General score.<br>
 moves.<br>
 And a score for each agent.<br>
+<p align="center">
 <img src="http://up419.siz.co.il/up3/jxzwzugotjod.jpeg" width="500" height="300">
+</p>
