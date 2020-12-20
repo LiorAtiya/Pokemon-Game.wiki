@@ -1,6 +1,6 @@
 Welcome to the Pokemon_Game wiki!
 
-
+**How to use in project**
 
 <p align="center">
 <img src="https://licensinginternational.org/wp-content/uploads/2019/11/Pokemon.jpg" width="800" height="300">
