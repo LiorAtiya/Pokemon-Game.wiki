@@ -32,3 +32,12 @@ In it you will be required to fill in 2 fields:
 1) ID in which the personal ID must be entered.
 2) Choose level- here you need to enter the stage number where you want to play (between 0-23)
 <img src="http://up419.siz.co.il/up1/yzyodtzteim5.jpeg" width="250" height="400">
+
+You will then be taken to the game window
+It will display the game board with the Pokemon and Agents graph according to the stage.
+Time to finish the game.
+stage.
+General score.
+moves.
+And a score for each agent.
+<img src="http://up419.siz.co.il/up3/jxzwzugotjod.jpeg" width="500" height="300">
