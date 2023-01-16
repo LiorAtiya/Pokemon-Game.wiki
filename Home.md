@@ -30,7 +30,7 @@ In it you will be required to fill in 2 fields:**
 1) ID- in which the personal ID must be entered.
 2) Choose level- here you need to enter the stage number where you want to play (between 0-23)
 <p align="center">
-<img src="http://up419.siz.co.il/up1/yzyodtzteim5.jpeg" width="250" height="400">
+<img src="https://user-images.githubusercontent.com/22147116/212735609-c3e7c69c-0080-40dd-8843-9f21a4b3faf7.png" width="250" height="400">
 </p>
 
 **You will then be taken to the game window<br>
@@ -43,7 +43,8 @@ moves.<br>
 And a score for each agent.<br>
 
 <p align="center">
-<img src="http://up419.siz.co.il/up3/jxzwzugotjod.jpeg" width="500" height="300">
+
+<img src="https://user-images.githubusercontent.com/22147116/212735864-e5717b80-ce22-454f-ba2e-6d4a71c3aa13.png" width="500" height="300">
 </p>
 
 When the time limit expires the game stops running
